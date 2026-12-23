@@ -2,6 +2,15 @@
 
 Animated aiming arcs for any game system on Foundry v14 (dnd5e, pf2e, projectfu, …), with the distance.
 
+![Aim lines curving from one token to two targets, with the distance on each](https://srpmango.com/static/w/readme-aim.webp)
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="https://srpmango.com/static/w/readme-aim-2.webp" alt="Distance on the line"><br><b>Distance on the line</b><br>Read the range to each target without the ruler.</td>
+    <td valign="top" width="50%"><img src="https://srpmango.com/static/w/readme-aim-3.webp" alt="Area skills"><br><b>Area skills</b><br>The area spins open until it reaches its real size.</td>
+  </tr>
+</table>
+
 - Distance: the system's own `Token#distanceTo` when it has one (pf2e); otherwise Foundry's grid with the world's
   diagonal rule, between the nearest squares the two tokens stand on, with elevation.
 
@@ -25,6 +34,8 @@ https://github.com/srpthemangoeater/srp-aim-lines/releases/latest/download/modul
 ## License
 
 [MIT](LICENSE). Made with the help of AI (Claude).
+
+The pictures in this README are not covered by the MIT License. Figures in the pictures: stage costume designs by Wilhelm (William Charles Pitcher, 1858-1925), © Victoria and Albert Museum, London. Maps: [2-Minute Tabletop](https://2minutetabletop.com/) (CC BY-NC 4.0).
 
 ## Tests
 
