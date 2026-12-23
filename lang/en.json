@@ -1,0 +1,25 @@
+{
+  "SRP-AIM-LINES": {
+    "Lines": {
+      "Name": "Show aim lines",
+      "Hint": "Whose lines you see on the map. Only you are affected.",
+      "All": "Everyone's",
+      "Mine": "Only mine",
+      "Off": "None"
+    },
+    "Hover": {
+      "Name": "Preview on hover",
+      "Hint": "With a token selected, hovering another token shows a faint line and the distance. Only you see it."
+    },
+    "Motion": {
+      "Name": "Line motion",
+      "Hint": "Still keeps the lines and the distance, without the moving light or the growing areas.",
+      "Full": "Full",
+      "Still": "Still"
+    },
+    "Areas": {
+      "Name": "Grow area skills",
+      "Hint": "Bursts, cones, lines and emanations spin and grow out to full size when you press the skill and when the area is placed. Looks only."
+    }
+  }
+}

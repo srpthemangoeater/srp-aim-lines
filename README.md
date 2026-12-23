@@ -1,0 +1,31 @@
+# SRP Aim Lines
+
+Animated aiming arcs for any game system on Foundry v14 (dnd5e, pf2e, projectfu, …), with the distance.
+
+- Distance: the system's own `Token#distanceTo` when it has one (pf2e); otherwise Foundry's grid with the world's
+  diagonal rule, between the nearest squares the two tokens stand on, with elevation.
+
+- Select a token and hover another: faint dashed arc and distance, only for you.
+- Target it: the arrow flies out and everyone sees it. Lines use the account colour of whoever is aiming.
+- Lines start from every token you have selected (Shift+click for a group), or from your character's token.
+- Players never see a line to or from a token they cannot see.
+- Areas (burst, cone, line, emanation, square) spin and grow to full size when pressed and when placed. Looks only.
+  Any region Foundry marks as a template (`flags.core.MeasuredTemplate`: dnd5e and legacy MeasuredTemplates) or pf2e's areas.
+- Works in Rutz's Tactics View (`rutz-diorama`): arcs go from standee to standee, and back to the 2D map when it closes.
+- Settings (per user): whose lines, hover preview, motion.
+
+## Install
+
+In Foundry's **Add-on Modules** tab press **Install Module** and paste this into **Manifest URL**:
+
+```
+https://github.com/srpthemangoeater/srp-aim-lines/releases/latest/download/module.json
+```
+
+## License
+
+[MIT](LICENSE). Made with the help of AI (Claude).
+
+## Tests
+
+`npm test`
