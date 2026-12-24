@@ -31,6 +31,15 @@ In Foundry's **Add-on Modules** tab press **Install Module** and paste this into
 https://github.com/srpthemangoeater/srp-aim-lines/releases/latest/download/module.json
 ```
 
+## Compatibility
+
+| | Supported | Tested on |
+| --- | --- | --- |
+| **Foundry VTT** | 14 | 14.368 |
+| **Game system** | Any | D&D 5e (`dnd5e`) 6.0.5, Pathfinder 2e (`pf2e`) 8.5.1 |
+
+Systems with their own way to measure, such as Pathfinder 2e, give the distance themselves. Every other system uses the grid and diagonal rule of your world. Foundry 13 and older are not supported. Foundry 15 has not been tried.
+
 ## License
 
 [MIT](LICENSE). Made with the help of AI (Claude).
