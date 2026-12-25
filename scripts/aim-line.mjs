@@ -94,6 +94,9 @@ export class AimLine extends PIXI.Container {
     const key = [a.x, a.y, a.r, b.x, b.y, b.r, mirrored].join();
     if (key === this.key) return false;
     this.key = key;
+    // Set even without an arc (two tokens on the very same spot): tick() needs both.
+    this.grid = grid;
+    this.end = b;
     const arc = buildArc(a, b, grid, mirrored);
     this.renderable = this.tag.renderable = !!arc;
     if (!arc) return true;
@@ -106,8 +109,6 @@ export class AimLine extends PIXI.Container {
     });
     pos.update(); nor.update(); along.update();
     this.uniforms.uLen = arc.length;
-    this.grid = grid;
-    this.end = b;
     const top = arc.points[Math.round(arc.points.length * 0.5)];
     this.tag.position.set(top.x, top.y);
     return true;
